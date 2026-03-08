@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+    <header>
+        <style>
+            .container {
+                background-color: #00cc00;
+                padding: 20px;
+                border-radius: 10px;
+            }
+            .center {
+                text-align: center;
+                
+
+            }
+            .bg {
+               
+                color: white;
+               
+            }
+            .cons {
+                text-align: center;
+                align-items:center ;
+                justify-content: center;
+                width: 700px;
+                text-align: justify;
+                background-color: #00cccc;
+                padding:20px;
+                border-radius:10px;
+                width:800px;
+                box-shadow:0 4px 10px rgba(0,0,0,0.2);
+            }
+            .loc_size {
+                width: 500px;
+                height: 300px;
+            }
+
+            .text {
+                font-family: 'Times New Roman';
+                font-size: 20;
+            }
+            .pic {
+                width: 150px;
+                height: 150px;
+            }
+            .iframe{
+                max-width:100%;
+                border-radius:10px;
+            }
+            
+            .school-map{
+                width:100%;
+                height:150px;
+                border-radius:8px;
+                border:none;
+                margin-top:10px;
+            }
+            .card{
+                background-color: #00cccc;
+                padding:20px;
+                border-radius:10px;
+                width:250px;
+                box-shadow:0 4px 10px rgba(0,0,0,0.2);
+            }
+
+            .card2{
+                background-color: #00cccc;
+                padding:20px;
+                border-radius:10px;
+                width:450px;
+                box-shadow:0 4px 10px rgba(0,0,0,0.2);
+            }
+        
+        </style>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale-1.0">
+        <title>Portfolio ni NOEL</title>
+    </header>
+    
+    <body style="font-family: 'Courier New', Courier, monospace; font-size: 20px; background-color: #00e6e6;">
+        <div class="bg">
+            <nav style="position:fixed; top: 0; left:0; right:0;flex-direction: column; height:56px; display:flex; align-items:center; justify-content:center; display: flex; gap:12px; text-align: center; background:rgba(0,0,0,0.55); color:#fff; z-index:9999; backdrop-filter: blur(4px);">
+            <div style="position:fixed ;justify-content: center;">
+                <a href="#home" style="color:inherit; text-decoration:none; font-weight:500;">(Home)</a>
+                <a href="#about" style="color:inherit; text-decoration:none; font-weight:500;">(About Me)</a>
+                <a href="#school" style="color:inherit; text-decoration:none; font-weight:500;">(School Attended)</a>
+                <a href="#skills" style="color:inherit; text-decoration:none; font-weight:500;">(Skills & Projectsu)</a>
+                <a href="#contact" style="color:inherit; text-decoration:none; font-weight:500;">(Contact)</a>
+            </nav>
+            </div>
+            <div id="home"
+             class="center" style="font-size: 35px;width: 100vw; height:100vh; align-items: center; justify-content: center; display: flex;">
+                <div>
+                     <h1>My Portfolio</h1>
+                <img src="pic.jpg" alt="uyuy" style="width: 400px; height: 400px; border-radius: 50%;">
+                <p>Hi, I'm <b>NOEL JAY B. BOHOL</b>, an aspiring developer.</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="about"
+        style="gap: 10px; display: flex; width: 100vw; height: 100vh; align-items: center; justify-content: center  ;" >
+            <div class="center" style="flex:1;padding:16px; padding-left: 50px; text-align: center; justify-content: center; align-items: center;">
+                <h1>About Me</h1>
+                <p class="cons" class="card3" style="line-height: 1.8;" >I am an aspiring developer with a strong interest in technology and programming. I enjoy learning how software and websites work, and I am constantly improving my coding skills through practice and building projects. My goal is to develop clean, efficient, and user-friendly applications that solve real-world problems. I am passionate about learning new tools, exploring modern technologies, and growing as a developer. As I continue my journey in the tech industry, I am committed to expanding my knowledge and contributing to meaningful and innovative projects.</p>
+            </div>
+            <div class="center" style="padding-right: 60px;">
+            <h1>Address</h1>
+            <P>
+                Purok 5, Tugas, Kiburiao, Quezon, Bukidnon
+            </P>
+                <iframe
+                width="500"
+                height="300"
+                style="border:0;"
+                loading="lazy"
+                allowfullscreen
+                src="https://www.google.com/maps?q=Kiburiao,Bukidnon&output=embed">
+                </iframe>
+            </div>
+        </div>
+
+        <div id="school"
+        class="center" style="width: 100vw; height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center;">
+            <h1> School Attended</h1>
+            
+            <div style="display: flex; gap: 100px;align-items: center;">
+                <div style="flex:1;padding:16px; border-radius:8px; text-align:center; box-sizing: border-box; background-color: #00cccc; padding-left: 30px;box-shadow:0 4px 10px rgba(0,0,0,0.2);">
+                    <h3>Elementary School</h3>
+                    <img src="elementary.jpg" class="pic" style="border-radius: 10px;">
+                    <h4>Kiburiao Central School <b>(2010-2018)</b></h4>
+                    <iframe
+                    class="school-map"
+                    loading="lazy"
+                    src="https://www.google.com/maps?q=Kiburiao Central School Bukidnon&output=embed">
+                    </iframe>
+
+                </div>
+
+                <div style="flex:1;padding:16px; border-radius:8px; text-align:center; box-sizing: border-box; background-color: #00cccc;box-shadow:0 4px 10px rgba(0,0,0,0.2);">
+                    <h3>Junior High School</h3>
+                    <img src="national.jpg" class="pic" style="border-radius: 10px;">
+                    <h4>Kiburiao National High School <b>(2018-2022)</b></h4>
+                    <iframe
+                    class="school-map"
+                    loading="lazy"
+                    src="https://www.google.com/maps?q=Kiburiao National High School Bukidnon&output=embed">
+                    </iframe>
+                </div>
+
+                <div style="flex:1;padding:16px; border-radius:8px; text-align:center; box-sizing: border-box; background-color: #00cccc;box-shadow:0 4px 10px rgba(0,0,0,0.2);">
+                    <h3>Senior High School</h3>
+                    <img src="national.jpg" class="pic" style="border-radius: 10px;">
+                    <h4>Kiburiao National High School <b>(2022-2024)</b></h4>
+                    <iframe
+                    class="school-map"
+                    loading="lazy"
+                    src="https://www.google.com/maps?q=Kiburiao National High School Bukidnon&output=embed">
+                    </iframe>
+                </div>
+                <div style="flex:1;padding: 11px; border-radius:8px; text-align:center; box-sizing: border-box; background-color: #00cccc;box-shadow:0 4px 10px rgba(0,0,0,0.2);">
+                    <h3>College</h3>
+                    <img src="aclc1.jpg" alt="" class="pic" style="border-radius: 10px;">
+                    <h4>ACLC COLLEGE OF BUKIDNON <b>(2024-Present)</b></h4>
+                    <iframe
+                    class="school-map"
+                    loading="lazy"
+                    src="https://www.google.com/maps?q=ACLC College Bukidnon&output=embed">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+     
+        <div id="skills"
+        class="center" style="display: flex; justify-content: center; gap: 300px; width: 100vw; height: 100vh; align-items: center;;">
+            <div class="card" >
+                <h1>Skills</h1>
+                <p>-HTML</p>
+                <p>-CSS</p>
+                <p>-Python</p>
+                <p>-Mag Lu2</p>
+            </div>
+            <div class="card2">
+                <h1>Projects</h1>
+                <ul>
+                    <li>Car Rental Management System</li>
+                    <li>Basic HTML/CSS Ecommerce Site</li>
+                    <li>Basix HTML/CSS Portfolio</li>
+                </ul>
+            </div>
+        </div>
+        <div id="contact"
+        class="center" style="width: 100vw; height: 90vh; justify-content: center; align-items: center; display: flex ; ">
+           <div class="card2" class="center">
+             <h1>Contact Me</h1>
+           
+            <ul> <b>Gmail: </b>boholnoeljay@gmail.com</ul>
+           
+            <ul class="center"> <b>Phone #:</b>09095844445</ul>
+             <a  href="https://www.facebook.com/noelbatoy.bohol" style="color:inherit; text-decoration:none; font-weight:500;"><b>FB link: </b>facebook Profile</a>
+           </div>
+            
+        </div>
+        <p style="font-size: 10px;">© 2026 BOHOL, NOEL JAY B.</p>
+
+
+
+    
+    </body>
+
+    
+</html>
